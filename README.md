@@ -2,6 +2,8 @@
 
 Zero-config, minimal-dependency response caching and deterministic replay for [`httpx`](https://github.com/encode/httpx) and [`httpx2`](https://github.com/pydantic/httpx2).
 
+Latest release: [v1.2.0](https://github.com/obendidi/httpx-cache/releases/tag/v1.2.0) ([Release Notes](https://obendidi.github.io/httpx-cache/releases/) · [Changelog](CHANGELOG.md) · [Docs](https://obendidi.github.io/httpx-cache/)).
+
 Built for API clients, scrapers, AI agents, and eval/test suites — with strict RFC 9111 caching when you want it.
 
 - **Zero forced runtime dependencies**: pure Python stdlib (`sqlite3`, `json`, `zlib`, `threading`, `asyncio`). Bring whichever client you already use (`httpx>=0.27,<1` or `httpx2>=2.5`), plus optional `[redis]` (`redis>=5`).

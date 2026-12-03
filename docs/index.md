@@ -25,4 +25,4 @@ assert r1.extensions["from_cache"] is False
 assert r2.extensions["from_cache"] is True
 ```
 
-See the [User Guide](./guide.md), [Policies & RFC 9111](./cache_control.md), [API Reference](./api.md), and [llms.txt](./llms.txt).
+See the [User Guide](./guide.md), [Policies & RFC 9111](./cache_control.md), [API Reference](./api.md), [Release Notes](./releases.md) ([v1.2.0](https://github.com/obendidi/httpx-cache/releases/tag/v1.2.0)), and [llms.txt](./llms.txt).
