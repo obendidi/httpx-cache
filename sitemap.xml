@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://obendidi.github.io/httpx-cache/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-12-10</lastmod>
     </url>
     <url>
          <loc>https://obendidi.github.io/httpx-cache/api/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-12-10</lastmod>
     </url>
     <url>
          <loc>https://obendidi.github.io/httpx-cache/benchmarks/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-12-10</lastmod>
     </url>
     <url>
          <loc>https://obendidi.github.io/httpx-cache/cache_control/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-12-10</lastmod>
     </url>
     <url>
          <loc>https://obendidi.github.io/httpx-cache/guide/</loc>
-         <lastmod>2026-11-27</lastmod>
+         <lastmod>2026-12-10</lastmod>
+    </url>
+    <url>
+         <loc>https://obendidi.github.io/httpx-cache/releases/</loc>
+         <lastmod>2026-12-10</lastmod>
     </url>
 </urlset>
