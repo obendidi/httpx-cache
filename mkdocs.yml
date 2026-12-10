@@ -33,6 +33,7 @@ nav:
   - Policies & RFC 9111: cache_control.md
   - API Reference: api.md
   - Benchmarks: benchmarks.md
+  - Release Notes: releases.md
 
 markdown_extensions:
   - admonition

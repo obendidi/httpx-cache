@@ -44,6 +44,8 @@ httpx_cache = "httpx_cache.pytest_plugin"
 Homepage = "https://github.com/obendidi/httpx-cache"
 Repository = "https://github.com/obendidi/httpx-cache"
 Documentation = "https://obendidi.github.io/httpx-cache/"
+Changelog = "https://github.com/obendidi/httpx-cache/releases"
+"Release Notes" = "https://obendidi.github.io/httpx-cache/releases/"
 Issues = "https://github.com/obendidi/httpx-cache/issues"
 
 [dependency-groups]
